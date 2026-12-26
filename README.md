@@ -71,12 +71,12 @@ pip install -r requirements.txt
 6. Start the application:
 
 ```bash
-uvicorn main:app --reload
+uvicorn main:app --reload --port 8001
 ```
 
 7. Open the API documentation:
 
-http://127.0.0.1:8000/docs
+http://127.0.0.1:8001/docs
 
 ## API Endpoint
 
