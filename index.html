@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriLingo | AI Claim Verification</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 9%;
+            border-bottom: 1px solid #263248;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px 90px;
+            background: linear-gradient(135deg, #0b1120, #132b48);
+        }
+
+        .tag {
+            display: inline-block;
+            color: #38bdf8;
+            border: 1px solid #2563eb;
+            padding: 7px 16px;
+            border-radius: 25px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 13px 27px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 75px 9%;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .about {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #172338;
+            border: 1px solid #293b53;
+            padding: 27px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .tech {
+            text-align: center;
+            color: #cbd5e1;
+            line-height: 2.5;
+        }
+
+        .tech span {
+            background: #172338;
+            border: 1px solid #334155;
+            padding: 9px 16px;
+            border-radius: 20px;
+            margin: 6px;
+            display: inline-block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #263248;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                padding: 18px 5%;
+            }
+            nav a {
+                margin-left: 10px;
+                font-size: 13px;
+            }
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">VeriLingo.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="tag">AI-Powered Claim Verification</div>
+
+    <h1>Don't Just Read It.<br>
+        <span>Verify It.</span>
+    </h1>
+
+    <p>
+        VeriLingo is an AI-based claim verification project
+        designed to assess information using evidence retrieval,
+        semantic similarity and trusted sources.
+    </p>
+
+    <a href="#about" class="button">Explore VeriLingo</a>
+</header>
+
+<section id="about">
+    <h2>About the Project</h2>
+
+    <p class="about">
+        VeriLingo aims to help users evaluate information and
+        identify potentially misleading claims. It uses Python,
+        FastAPI and evidence-based verification techniques to
+        generate verdicts from a stored evidence database.
+        This is an early-stage prototype.
+    </p>
+</section>
+
+<section id="features">
+    <h2>Key Features</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Claim Verification</h3>
+            <p>Accepts text claims through a REST API and returns a verification verdict.</p>
+        </div>
+
+        <div class="card">
+            <h3>Evidence Retrieval</h3>
+            <p>Includes a semantic retrieval module to find relevant supporting evidence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Similarity Analysis</h3>
+            <p>Uses sentence embeddings and cosine similarity to compare text.</p>
+        </div>
+
+        <div class="card">
+            <h3>Source References</h3>
+            <p>Provides evidence source names and reference URLs in API responses.</p>
+        </div>
+    </div>
+</section>
+
+<section id="technology">
+    <h2>Technologies Used</h2>
+
+    <div class="tech">
+        <span>Python</span>
+        <span>FastAPI</span>
+        <span>Sentence Transformers</span>
+        <span>Scikit-learn</span>
+        <span>Natural Language Processing</span>
+        <span>JSON</span>
+        <span>Uvicorn</span>
+    </div>
+</section>
+
+<footer>
+    <p>VeriLingo | AI-Based Claim Verification Project</p>
+    <p>Built with Python and FastAPI</p>
+</footer>
+
+</body>
+</html>
